@@ -6,39 +6,7 @@
 
 <p><img src="assets/work.svg" width="100%" alt="Selected work" /></p>
 
-<img align="right" width="23%" src="assets/neuroscan-thumbnail.svg" alt="" />
-
-**NeuroScan** · *Private repository*
-
-Segments gliomas across four MRI sequences using a 3D U-Net. Maps uncertainty and tests how each sequence affects predictions. Research use only.
-
-<sub>PyTorch · 3D U-Net · MONAI</sub>
-
-<br clear="all" />
-
----
-
-<img align="right" width="23%" src="assets/modelguard-thumbnail.svg" alt="" />
-
-**[ModelGuard ↗](https://github.com/aadeshbuilds/ModelGuard)**
-
-Checks where classifiers fail, flags high-confidence errors and compares calibration and data drift across models.
-
-<sub>scikit-learn · SciPy · pytest</sub>
-
-<br clear="all" />
-
----
-
-<img align="right" width="23%" src="assets/finshield-thumbnail.svg" alt="" />
-
-**[FinShield AI ↗](https://github.com/aadeshbuilds/finance-analyzer)**
-
-Scores individual transactions and CSV batches for potential fraud using models trained on simulated PaySim data.
-
-<sub>XGBoost · Random Forest · Streamlit</sub>
-
-<br clear="all" />
+<p align="center"><img width="32%" src="assets/neuroscan-project-card.png" alt="NeuroScan — Private 3D MRI segmentation research with PyTorch and 3D U-Net" /> <a href="https://github.com/aadeshbuilds/ModelGuard"><img width="32%" src="assets/modelguard-project-card.png" alt="ModelGuard — Classifier calibration and drift analysis with scikit-learn and SciPy" /></a> <a href="https://github.com/aadeshbuilds/finance-analyzer"><img width="32%" src="assets/finshield-project-card.png" alt="FinShield AI — Transaction fraud detection with XGBoost and Streamlit" /></a></p>
 
 <p><img src="assets/focus-title.svg" width="100%" alt="Technical focus" /></p>
 
