@@ -6,7 +6,39 @@
 
 <p><img src="assets/work.svg" width="100%" alt="Selected work" /></p>
 
-<p align="center"><a href="https://github.com/aadeshbuilds/NeuroScan"><img src="assets/neuroscan.svg" width="32%" alt="NeuroScan — 3D glioma segmentation from multimodal MRI, with uncertainty estimation, modality ablation and failure-case analysis. Research project; not for diagnosis. PyTorch · 3D U-Net · MONAI" /></a> <a href="https://github.com/aadeshbuilds/ModelGuard"><img src="assets/modelguard.svg" width="32%" alt="ModelGuard — ML classifier reliability toolkit with calibration, confidence analysis, model comparison and statistical drift detection. scikit-learn · SciPy · pytest" /></a> <a href="https://github.com/aadeshbuilds/finance-analyzer"><img src="assets/finshield.svg" width="32%" alt="FinShield AI — Fraud-detection demonstration with feature engineering, stratified evaluation, model tuning and interactive transaction analytics. XGBoost · Random Forest · Streamlit" /></a></p>
+<img align="right" width="23%" src="assets/neuroscan-thumbnail.svg" alt="" />
+
+**NeuroScan** · *Private repository*
+
+Segments gliomas across four MRI sequences using a 3D U-Net. Maps uncertainty and tests how each sequence affects predictions. Research use only.
+
+<sub>PyTorch · 3D U-Net · MONAI</sub>
+
+<br clear="all" />
+
+---
+
+<img align="right" width="23%" src="assets/modelguard-thumbnail.svg" alt="" />
+
+**[ModelGuard ↗](https://github.com/aadeshbuilds/ModelGuard)**
+
+Checks where classifiers fail, flags high-confidence errors and compares calibration and data drift across models.
+
+<sub>scikit-learn · SciPy · pytest</sub>
+
+<br clear="all" />
+
+---
+
+<img align="right" width="23%" src="assets/finshield-thumbnail.svg" alt="" />
+
+**[FinShield AI ↗](https://github.com/aadeshbuilds/finance-analyzer)**
+
+Scores individual transactions and CSV batches for potential fraud using models trained on simulated PaySim data.
+
+<sub>XGBoost · Random Forest · Streamlit</sub>
+
+<br clear="all" />
 
 <p><img src="assets/focus-title.svg" width="100%" alt="Technical focus" /></p>
 
