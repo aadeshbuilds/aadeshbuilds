@@ -1,0 +1,30 @@
+name: Refresh contribution landscape
+on:
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ['assets/contributions-3d.svg']
+permissions:
+  contents: write
+concurrency: calendar-refresh
+jobs:
+  refresh:
+    if: github.repository == 'aadeshbuilds/aadeshbuilds' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 scripts/calendar_graph.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git add assets/contributions-3d.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh contribution landscape'
+          git push origin HEAD:main

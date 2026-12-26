@@ -1,28 +1,47 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aadeshbuilds"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=aadeshbuilds&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-tank?username=aadeshbuilds&mode=dark&v=2026-11-11" width="100%" alt="Aadesh's repositories as an aquarium" />
-</picture></a>
+<img src="assets/Neural-Glass-V2.gif" alt="Aadesh Kadam — AI/ML Engineering Student. Translucent glass neural architecture." width="100%" />
 
-<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
+**B.Tech in Artificial Intelligence & Machine Learning** · M. S. Ramaiah University of Applied Sciences · Expected graduation 2028
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=aadeshbuilds&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-about?username=aadeshbuilds&mode=dark&v=2026-11-11" width="100%" alt="About Aadesh: AI &amp;amp; ML Engineering Student • Building real-world intelligent systems · Currently building an AI-powered Personal Finance &amp;amp; Fraud Detection System · Focused on Ma" />
-</picture>
+I build and experiment with machine learning systems, with an emphasis on model architectures, reliable evaluation, and practical AI applications.
 
-<a href="https://github.com/aadeshbuilds/finance-analyzer"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=aadeshbuilds&i=0&r=finance-analyzer&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=aadeshbuilds&i=0&r=finance-analyzer&mode=dark&v=2026-11-11" width="49%" alt="finance-analyzer: AI-powered personal finance analyzer with smart anomaly detection, fraud probability estimation, and interactive dashboard built with Python, Scikit-learn, and Streamlit." /></picture></a> <a href="https://github.com/aadeshbuilds/Portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=aadeshbuilds&i=1&r=Portfolio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=aadeshbuilds&i=1&r=Portfolio&mode=dark&v=2026-11-11" width="49%" alt="Portfolio: Config files for my GitHub profile." /></picture></a>
-<a href="https://github.com/aadeshbuilds/roadguard-r"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=aadeshbuilds&i=2&r=roadguard-r&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=aadeshbuilds&i=2&r=roadguard-r&mode=dark&v=2026-11-11" width="49%" alt="roadguard-r: Reliability-aware road damage detector: YOLO nano on RDD2022 (India to Japan), with a review policy for uncertain predictions" /></picture></a> <a href="https://github.com/aadeshbuilds/ModelGuard"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=aadeshbuilds&i=3&r=ModelGuard&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=aadeshbuilds&i=3&r=ModelGuard&mode=dark&v=2026-11-11" width="49%" alt="ModelGuard: Python/Streamlit tool for testing ML classifier reliability — beyond accuracy, into calibration, confidence, and trust" /></picture></a>
+[LinkedIn](https://www.linkedin.com/in/aadesh-kadam-09693b446/) · [Email](mailto:aadesh.kadam.ai@gmail.com)
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=aadeshbuilds&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-stack?username=aadeshbuilds&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, Python" />
-</picture>
+## Selected work
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=aadeshbuilds&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-log?username=aadeshbuilds&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+| [NeuroScan](https://github.com/aadeshbuilds/NeuroScan) | [ModelGuard](https://github.com/aadeshbuilds/ModelGuard) | [FinShield AI](https://github.com/aadeshbuilds/finance-analyzer) |
+| :--- | :--- | :--- |
+| <a href="https://github.com/aadeshbuilds/NeuroScan"><img src="assets/neuroscan.svg" width="100%" alt="Layered volumetric segmentation visualization" /></a> | <a href="https://github.com/aadeshbuilds/ModelGuard"><img src="assets/modelguard.svg" width="100%" alt="Glass calibration and reliability visualization" /></a> | <a href="https://github.com/aadeshbuilds/finance-analyzer"><img src="assets/finshield.svg" width="100%" alt="Glass transaction network visualization" /></a> |
+| 3D glioma segmentation from multimodal MRI, with uncertainty estimation, modality ablation and failure-case analysis. Research project; not for diagnosis. | ML classifier reliability toolkit with calibration, confidence analysis, model comparison and statistical drift detection. | Fraud-detection demonstration with feature engineering, stratified evaluation, model tuning and interactive transaction analytics. |
+| **PyTorch · 3D U-Net · MONAI** | **scikit-learn · SciPy · pytest** | **XGBoost · Random Forest · Streamlit** |
 
-<a href="https://github.com/aadeshbuilds">GitHub</a>
+## Technical focus
 
-<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aadeshbuilds">GitSkins</a></sub>
+**Deep Learning** · **Generative AI** · **Large Language Models** · **Computer Vision** · **Applied AI Research** · **ML Engineering**
+
+<table>
+<tr>
+<td width="28%"><img src="assets/study.gif" width="100%" alt="Orbiting nodes around a rotating glass core" /></td>
+<td width="72%"><img src="assets/focus.svg" width="100%" alt="Currently studying attention mechanisms and Transformer architectures" /></td>
+</tr>
+</table>
+
+## Engineering toolkit
+
+| Domain | Technologies & practices |
+| :--- | :--- |
+| Machine learning | Python · scikit-learn · XGBoost · model evaluation · anomaly detection |
+| Deep learning | PyTorch · MONAI · Anomalib · neural architectures · transfer learning · 3D deep learning |
+| Model engineering | Training & optimization · inference pipelines · GPU-accelerated computing · uncertainty analysis |
+| Data & development | NumPy · pandas · pytest · Git · Streamlit |
+
+## Contribution activity
+
+<img src="assets/contributions-3d.svg" alt="GitHub contribution calendar" width="100%" />
+
+
+
+## Beyond engineering
+
+I’m interested in emerging technologies, open-source development, Japanese language and culture, and futuristic system design.
+
+[LinkedIn](https://www.linkedin.com/in/aadesh-kadam-09693b446/) · [Email](mailto:aadesh.kadam.ai@gmail.com)
